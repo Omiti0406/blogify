@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogify – Modern Blogging Platform</title>
+    <style>
+        body {
+            font-family: 'Inter', Arial, sans-serif;
+            margin: 0;
+            background: #f5f7fa;
+            color: #232323;
+        }
+        .navbar {
+            background: #fff;
+            box-shadow: 0 1px 12px rgba(0,0,0,0.08);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.8rem 2rem;
+        }
+        .navbar .logo {
+            font-weight: bold;
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+            color: #3659e3;
+        }
+        .navbar ul {
+            display: flex;
+            list-style: none;
+            gap: 1.6rem;
+        }
+        .navbar a {
+            text-decoration: none;
+            color: #232323;
+            font-size: 1rem;
+            transition: color 0.2s;
+        }
+        .navbar a:hover {
+            color: #3659e3;
+        }
+        .container {
+            max-width: 760px;
+            margin: 2rem auto;
+            background: #fff;
+            border-radius: 1rem;
+            box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+            padding: 2rem;
+        }
+        .articles {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        .article-card {
+            padding: 1.5rem;
+            background: #f9fafd;
+            border-radius: 1rem;
+            transition: box-shadow 0.2s;
+            box-shadow: 0 1px 8px rgba(0,0,0,0.06);
+            cursor: pointer;
+            border-left: 5px solid #3659e3;
+        }
+        .article-card:hover {
+            box-shadow: 0 4px 16px rgba(54,89,227,0.09);
+        }
+        .article-title {
+            font-size: 1.2rem;
+            margin-bottom: 0.6rem;
+            font-weight: 600;
+        }
+        .article-meta {
+            color: #6b7b8b;
+            font-size: 0.98rem;
+            margin-bottom: 0.5rem;
+        }
+        .article-excerpt {
+            color: #444;
+            font-size: 1rem;
+        }
+        @media (max-width: 600px) {
+            .container { padding: 1rem; }
+            .navbar { flex-direction: column; gap: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <span class="logo">Blogify</span>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Login</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <h1>Latest Articles</h1>
+        <div class="articles" id="articleList">
+            <!-- Rendered by JS/Django. Example: -->
+            <div class="article-card" onclick="window.location.href='article/1/'">
+                <div class="article-title">How to Build a Modern Django Blog</div>
+                <div class="article-meta">by Priya | Aug 8, 2025</div>
+                <div class="article-excerpt">A step-by-step guide to designing your blog with the latest UI/UX standards.</div>
+            </div>
+            <div class="article-card" onclick="window.location.href='article/2/'">
+                <div class="article-title">Integrating Comments: Best Practices</div>
+                <div class="article-meta">by Ravi | Aug 6, 2025</div>
+                <div class="article-excerpt">Learn how to structure your comment section for maximum engagement and clarity.</div>
+            </div>
+            <!-- More articles here -->
+        </div>
+    </div>
+</body>
+</html>
